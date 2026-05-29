@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Odtwarzacz</string>
+    <string name="play_button">Play Button</string>
+    <string name="stop_button">Stop Button</string>
+    <string name="pause_button">Pause Button</string>
+    <string name="utw_r_1">Utwór 1</string>
+    <string name="utw_r_2">Utwór 2</string>
+</resources>

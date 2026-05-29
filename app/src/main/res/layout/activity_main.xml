@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="50dp"
+        android:gravity="center">
+
+        <ImageButton
+            android:id="@+id/btnPlay"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_margin="8dp"
+            android:src="@drawable/play2"
+            android:onClick="Play"
+            android:contentDescription="@string/play_button" />
+
+        <ImageButton
+            android:id="@+id/btnStop"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_margin="8dp"
+            android:src="@drawable/stop2"
+            android:onClick="Stop"
+            android:contentDescription="@string/stop_button" />
+
+        <ImageButton
+            android:id="@+id/btnPause"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_margin="8dp"
+            android:src="@drawable/pause2"
+            android:onClick="Pauza"
+            android:contentDescription="@string/pause_button" />
+
+    </LinearLayout>
+
+    <RadioGroup
+        android:id="@+id/radiogrupa"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:orientation="vertical">
+
+        <RadioButton
+            android:id="@+id/rbMusic1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/utw_r_1" />
+
+        <RadioButton
+            android:id="@+id/rbMusic2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/utw_r_2"
+            android:checked="true" />
+
+    </RadioGroup>
+
+</LinearLayout>
